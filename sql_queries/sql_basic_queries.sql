@@ -1,6 +1,9 @@
 create database banking_data;
 
 select top 5 * from customer;
+select * from gender;
+select top 5 * from banking_realtionships;
+select top 5 * from investment_advisiors;
 
 -- 1. Basic Filtering & Sorting
 
